@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="rl-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="52%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="rl-ring" x1="18" y1="16" x2="46" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#dbeafe" stop-opacity="0.92" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#rl-bg)" />
+  <rect x="5" y="5" width="54" height="54" rx="14" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.5" />
+  <circle cx="32" cy="32" r="14.5" stroke="url(#rl-ring)" stroke-width="4.2" />
+  <g stroke="#ffffff" stroke-width="3.2" stroke-linecap="round">
+    <line x1="32" y1="10.5" x2="32" y2="17" />
+    <line x1="48.8" y1="18.6" x2="43.7" y2="22.7" />
+    <line x1="53" y1="36.8" x2="46.6" y2="35.3" />
+    <line x1="41.3" y1="51.4" x2="38.5" y2="45.5" />
+    <line x1="22.7" y1="51.4" x2="25.5" y2="45.5" />
+    <line x1="11" y1="36.8" x2="17.4" y2="35.3" />
+    <line x1="15.2" y1="18.6" x2="20.3" y2="22.7" />
+  </g>
+  <circle cx="32" cy="32" r="6.2" fill="#ffffff" />
+  <circle cx="32" cy="32" r="2.8" fill="#2563eb" />
+</svg>

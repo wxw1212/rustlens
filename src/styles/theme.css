@@ -1,0 +1,169 @@
+/* RustLens Theme System - Default: Light Blue (淡蓝色) */
+
+:root,
+html[data-theme="light-blue"] {
+  --bg-app: #edf4fc;
+  --bg-topbar: #e3eefb;
+  --bg-hotbar: #dbe8f8;
+  --bg-sidebar: #eef5fd;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f2f7fe;
+  --bg-surface-active: #e0edfc;
+  --bg-input: #ffffff;
+  --bg-pill: #e6f0fc;
+  --bg-dock: #ffffff;
+  --bg-dock-header: #eaf2fb;
+
+  --border-subtle: #d3e1f1;
+  --border-strong: #b9cde4;
+
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #75879c;
+  --text-link: #1d6fd8;
+
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: #dbeafe;
+  --accent-contrast: #ffffff;
+
+  --status-success: #16a34a;
+  --status-success-bg: #dcfce7;
+  --status-warning: #d97706;
+  --status-warning-bg: #fef3c7;
+  --status-error: #dc2626;
+  --status-error-bg: #fee2e2;
+
+  --shadow-sm: 0 1px 2px rgba(30, 58, 138, 0.06);
+  --shadow-md: 0 6px 20px rgba(30, 58, 138, 0.12);
+  --scrollbar-thumb: #bfd2e8;
+}
+
+html[data-theme="light-teal"] {
+  --bg-app: #f4f5f7;
+  --bg-topbar: #eceef1;
+  --bg-hotbar: #e6e8ec;
+  --bg-sidebar: #f4f5f7;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f7f9fa;
+  --bg-surface-active: #e5f5f4;
+  --bg-input: #ffffff;
+  --bg-pill: #edf0f4;
+  --bg-dock: #ffffff;
+  --bg-dock-header: #f3f5f8;
+
+  --border-subtle: #e1e4e8;
+  --border-strong: #cbd2d9;
+
+  --text-primary: #24292e;
+  --text-secondary: #52606d;
+  --text-muted: #7b8794;
+  --text-link: #3d90ce;
+
+  --accent: #00a7a0;
+  --accent-hover: #008b85;
+  --accent-soft: #d9f3f2;
+  --accent-contrast: #ffffff;
+
+  --status-success: #2ea043;
+  --status-success-bg: #dafbe1;
+  --status-warning: #d97706;
+  --status-warning-bg: #fef3c7;
+  --status-error: #cf222e;
+  --status-error-bg: #ffebe9;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.12);
+  --scrollbar-thumb: #c8cfd8;
+}
+
+html[data-theme="dark"] {
+  --bg-app: #151921;
+  --bg-topbar: #1b202b;
+  --bg-hotbar: #13171f;
+  --bg-sidebar: #1b202b;
+  --bg-surface: #1f2532;
+  --bg-surface-hover: #272f40;
+  --bg-surface-active: #1e3352;
+  --bg-input: #161b24;
+  --bg-pill: #283042;
+  --bg-dock: #1a202c;
+  --bg-dock-header: #222938;
+
+  --border-subtle: #2c3547;
+  --border-strong: #3b465c;
+
+  --text-primary: #e6edf7;
+  --text-secondary: #a5b4cb;
+  --text-muted: #74849c;
+  --text-link: #60a5fa;
+
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --accent-soft: #1d365c;
+  --accent-contrast: #ffffff;
+
+  --status-success: #4ade80;
+  --status-success-bg: rgba(74, 222, 128, 0.15);
+  --status-warning: #fbbf24;
+  --status-warning-bg: rgba(251, 191, 36, 0.15);
+  --status-error: #f87171;
+  --status-error-bg: rgba(248, 113, 113, 0.15);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --scrollbar-thumb: #3c475d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  color: var(--text-primary);
+  background: var(--bg-app);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  opacity: 0.85;
+}
+
+.mono {
+  font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: var(--text-primary);
+}
