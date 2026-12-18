@@ -16,7 +16,7 @@
 ### 1. 集群工作台（淡蓝默认主题 + 顶部多集群页签）
 左侧 Hotbar 快捷切换集群，顶部支持同时打开多个集群页签并独立记忆各自的视图、Namespace 与搜索条件：
 
-![RustLens 集群工作台](docs/images/cluster-workloads.png)
+![RustLens 集群工作台](docs/images/cluster-workloads-v2.png)
 
 ### 2. 集群目录与一键同步（支持 Web 端与桌面端）
 支持自动只读扫描本机 **Freelens**、**Lens** 与 `~/.kube/config` 已有集群并一键导入，也支持手动选择文件或粘贴 YAML：
