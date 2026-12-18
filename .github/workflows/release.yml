@@ -47,7 +47,7 @@ jobs:
           workspaces: "src-tauri -> target"
 
       - name: Install frontend dependencies
-        run: npm ci
+        run: npm install --registry=https://registry.npmjs.org --no-audit --no-fund
 
       - name: Build frontend
         run: npm run build
