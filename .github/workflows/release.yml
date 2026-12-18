@@ -46,7 +46,10 @@ jobs:
           workspaces: "src-tauri -> target"
 
       - name: Install frontend dependencies
-        run: npm install --include=dev --registry=https://registry.npmjs.org --no-audit --no-fund
+        shell: bash
+        run: |
+          rm -f package-lock.json
+          npm install --no-package-lock --include=dev --registry=https://registry.npmjs.org --no-audit --no-fund
 
       - name: Build frontend
         run: npm run build
